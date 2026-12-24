@@ -3,7 +3,7 @@
   <img src="assets/banner-dark.webp" alt="Mehul Kumar. I build web apps, AI tools and games." width="100%">
 </picture></a>
 
-I'm a full-stack developer at **Cyntius Studios** in New Delhi. By day it's web apps and AI tools for startups, from the interface down to the database and the deployment. The rest of the time I build things I wish existed, and put the code here.
+I'm a full-stack developer at **Cynthius Studios** in New Delhi. By day it's web apps and AI tools for startups, from the interface down to the database and the deployment. The rest of the time I build things I wish existed, and put the code here.
 
 **[See everything on mehulkumar.dev](https://mehulkumar.dev)**
 
