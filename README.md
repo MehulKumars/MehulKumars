@@ -38,24 +38,20 @@ You wear earphones and a watch, and a call comes in. You choose who gets it, not
 
 ## More tools
 
-| | |
-| --- | --- |
-| [**skillaudit**](https://github.com/MehulKumars/skillaudit) | Finds malware, prompt injection and hidden payloads in AI-agent skills before you install them. Offline, no dependencies. |
-| [**Overheard**](https://github.com/MehulKumars/overheard) | One search across Reddit, YouTube, Hacker News and more, with every quote linked to its source. Rust, running in your browser. [Open it](https://mehulkumars.github.io/overheard/) |
-| [**Boardlift**](https://github.com/MehulKumars/boardlift) | Turns a lecture video into a PDF of everything that was on the board, with the teacher gone. |
-| [**TopBar**](https://github.com/MehulKumars/topbar) | A status bar for Windows in the style of Waybar. One native exe under 1 MB. |
-| [**Hyprland dotfiles**](https://github.com/MehulKumars/hyprland-dotfiles) | My Arch desktop, with a safety net for updates. |
+- [**skillaudit**](https://github.com/MehulKumars/skillaudit): Finds malware, prompt injection and hidden payloads in AI-agent skills before you install them. Offline, no dependencies.
+- [**Overheard**](https://github.com/MehulKumars/overheard): One search across Reddit, YouTube, Hacker News and more, with every quote linked to its source. Rust, running in your browser. [Open it](https://mehulkumars.github.io/overheard/)
+- [**Boardlift**](https://github.com/MehulKumars/boardlift): Turns a lecture video into a PDF of everything that was on the board, with the teacher gone.
+- [**TopBar**](https://github.com/MehulKumars/topbar): A status bar for Windows in the style of Waybar. One native exe under 1 MB.
+- [**Hyprland dotfiles**](https://github.com/MehulKumars/hyprland-dotfiles): My Arch desktop, with a safety net for updates.
 
 ## Games
 
 I make small puzzle games as [Tiffin Games](https://tiffingames.com), and I'm working on a horror game in Unreal Engine 5 with a team.
 
-| | |
-| --- | --- |
-| [**Sushi Loop**](https://github.com/MehulKumars/sushi-loop) | Plates ride the belt one step every time you take one. Pack each bento with three of a kind. |
-| [**Halves**](https://github.com/MehulKumars/halves) | A calm mahjong-style puzzle of mirror-cut halves. |
-| [**Label Hunt**](https://github.com/MehulKumars/Label-Hunt) | Sort word cards into jars by a category you have to work out. |
-| [**Siesta**](https://github.com/MehulKumars/siesta-town) | A daily shadow puzzle that lives in a Reddit post. |
+- [**Sushi Loop**](https://github.com/MehulKumars/sushi-loop): Plates ride the belt one step every time you take one. Pack each bento with three of a kind.
+- [**Halves**](https://github.com/MehulKumars/halves): A calm mahjong-style puzzle of mirror-cut halves.
+- [**Label Hunt**](https://github.com/MehulKumars/Label-Hunt): Sort word cards into jars by a category you have to work out.
+- [**Siesta**](https://github.com/MehulKumars/siesta-town): A daily shadow puzzle that lives in a Reddit post.
 
 ## What I build with
 
