@@ -1,7 +1,4 @@
-<a href="https://mehulkumar.dev"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-  <img src="assets/banner-light.webp" alt="Full-stack developer building web apps, AI tools and games. Beside it, my projects take turns." width="100%">
-</picture></a>
+<a href="https://mehulkumar.dev"><img src="assets/banner.webp" alt="Full-stack developer building web apps, AI tools and games. Beside it, my projects take turns." width="100%"></a>
 
 I'm a full-stack developer at **Cynthius Studios**. I work on the whole product, from the first screen to the database and the launch. The rest of the time I build things I wish existed, and put the code here.
 
